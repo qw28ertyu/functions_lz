@@ -8,6 +8,11 @@ def length(radius): #вычисление длины окружности
 
 def main():
     radius = float(input("введите радиус круга: "))
+
+    if radius < 0:
+        print("ошибка: радиус не может быть отрицательным")
+        return
+        
     S = area(radius)
     C = length(radius)
     print(f"площадь вашего круга: {S:.2f}")
